@@ -1,0 +1,2 @@
+telegram.bot.token=YOUR_TOKEN
+telegram.api.url=https://api.telegram.org/bot

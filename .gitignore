@@ -1,0 +1,8 @@
+target/
+.idea/
+*.iml
+.DS_Store
+*.log
+.env
+otp-codes.txt
+src/main/resources/telegram.properties
